@@ -1,3 +1,3 @@
 # JavaScript
 
-A javascript project
+A javascript project.
