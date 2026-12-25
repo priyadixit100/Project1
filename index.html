@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+
+    <body>
+        <!--***************  lesson-18 ******************-->
+        <h1 id="mainHeading">Radha vallabh shree harivansh</h1>
+
+        <h2>Product Dashboard</h2>
+
+        <!-- Search -->
+        <input type="text"
+            id="searchInput"
+            placeholder="Search products...">
+
+        <!-- Category -->
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+        </select>
+
+        <!-- Sorting -->
+        <select id="sortFilter">
+            <option value="default">Default Sorting</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+        </select>
+
+        <select id="availability">
+            <option value="all">All Products</option>
+            <option value="instock">In Stock</option>
+            <option value="outofstock">Out of Stock</option>
+        </select>
+
+
+        <!-- Messages Loading -->
+        <p id="loading">Loading products...</p>
+        <p id="total"></p>
+        <p id="error"></p>
+
+        <button id="retryBtn"
+            hidden>Retry</button>
+
+        <p id="empty"></p>
+
+        <!-- Products -->
+        <div id="productList">
+
+        </div>
+
+        <!-- Pagination - means dividing content into separate pages -->
+        <div id="pagination">
+            <button id="prevBtn">Previous</button>
+            <span id="pageInfo"></span>
+            <button id="nextBtn">Next</button>
+        </div>
+
+        <div id="productDetails"></div>
+    </body>
+
+</html>
